@@ -4,6 +4,15 @@ What changed in each release of Destiny Unbound. The release workflow uses the s
 GitHub release notes. Builds: [GitHub releases](https://github.com/ScikuVRC/destiny-unbound/releases) and
 [itch.io](https://bzrkherja.itch.io/destiny-unbound).
 
+## 0.3.0-alpha.13 (2026-12-18)
+
+### Discontinued
+
+- **Destiny Unbound is discontinued** and won't get further updates. This is the final build, and it stays playable.
+  Thank you to everyone who played and tested.
+- The title screen, README and roadmap now say so, in every language the game supports.
+- The code stays on GitHub under the GPL for anyone who wants to fork it.
+
 ## 0.3.0-alpha.12 (2026-11-23)
 
 ### New

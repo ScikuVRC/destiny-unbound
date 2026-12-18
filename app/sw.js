@@ -1,5 +1,5 @@
 /* Destiny Unbound service worker: cache-first for the app shell so it works offline */
-const CACHE = 'fatewheel-v95';
+const CACHE = 'fatewheel-v96';
 const FILES = [
   './',
   'index.html',

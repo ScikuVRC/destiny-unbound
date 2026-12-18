@@ -2,7 +2,7 @@
 
 > **Discontinued (2026-12-18).** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
 
-Current build: **0.3.0-alpha.12**. Ready-to-send invite texts are in [tester-invite.md](tester-invite.md).
+Current build: **0.3.0-alpha.13**. Ready-to-send invite texts are in [tester-invite.md](tester-invite.md).
 
 ## Goals
 

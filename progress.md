@@ -2,7 +2,7 @@
 
 A running record of where the game stands. Update it when something ships, starts or gets decided.
 This file is public: server addresses, account, payment and moderation details go in `private-notes.md` (not on GitHub).
-Last updated: 2026-11-23 · Current version: **0.3.0-alpha.12**
+Last updated: 2026-12-18 · Current version: **0.3.0-alpha.13**
 
 Legend: ✅ done · 🔄 in progress · ⬜ to do · 💭 idea, not decided
 
@@ -54,6 +54,7 @@ Legend: ✅ done · 🔄 in progress · ⬜ to do · 💭 idea, not decided
 | Five new story arcs | 0.3.0-alpha.10 | ✅ released 2026-11-23 |
 | save slots, keyboard help, saga search, one-handed mode | 0.3.0-alpha.11 | ✅ released 2026-11-23 |
 | the Gauntlet, companion arcs, kingdom management | 0.3.0-alpha.12 | ✅ released 2026-11-23 |
+| Final build: the project is discontinued | 0.3.0-alpha.13 | ✅ released 2026-12-18 |
 | Alpha test with 5-15 players | two weeks after release | ⬜ |
 | Beta (fixes from the alpha, signed build, store page) | 0.2.0-beta.1 | ⬜ |
 | 1.0 on itch.io | 1.0.0 | ⬜ |
