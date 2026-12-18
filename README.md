@@ -26,7 +26,7 @@ chapter, until they retire, ascend or fall.
 </div>
 
 > **Status: discontinued.** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
-> The final build is 0.3.0-alpha.12 (plus this notice). The [changelog](CHANGELOG.md) lists what is in it, and the
+> The final build is 0.3.0-alpha.13. The [changelog](CHANGELOG.md) lists what is in it, and the
 > code stays here under the GPL for anyone who wants to fork it.
 
 ---
