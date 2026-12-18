@@ -254,6 +254,9 @@
       '</div>' +
       '<div class="foot"><span>v' +
       H.esc(FW.VERSION) +
+      ' · <b class="discont">' +
+      H.esc(t('Discontinued: no further updates. Thank you for playing!')) +
+      '</b>' +
       (mods.length ? ' · ' + H.esc(t('Mods')) + ': ' + H.esc(mods.join(', ')).slice(0, 80) : '') +
       '</span><span class="hint" id="navHint"></span>' +
       '<span class="links"><button data-l="ach">' +

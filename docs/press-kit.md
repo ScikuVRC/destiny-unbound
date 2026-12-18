@@ -1,5 +1,7 @@
 # Destiny Unbound: press kit
 
+> **Discontinued (2026-12-18).** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
+
 Everything a writer, streamer or curator needs on one page. All images here may be used to cover the game.
 
 ## Fact sheet

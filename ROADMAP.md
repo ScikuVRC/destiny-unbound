@@ -1,5 +1,7 @@
 # Destiny Unbound roadmap
 
+> **Discontinued (2026-12-18).** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested. Nothing below will be built; it is kept as a record of what was planned.
+
 What's coming, roughly in order. Destiny Unbound is made by one person in their spare time, so there are no dates:
 things land when they're ready, in small updates. Plans change with what players ask for, so tell us what you
 want most on the [Discord](https://discord.gg/McDS5HVxzJ) (there's a poll running) or in

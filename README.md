@@ -25,10 +25,9 @@ chapter, until they retire, ascend or fall.
 <img src="docs/media/destiny-unbound.gif" alt="The race wheel creeps onto its rarest slice and lights up, then a finished hero card with a painted portrait appears" width="720">
 </div>
 
-> **Status: early alpha.** The game is playable from start to finish, but expect rough edges. See the
-> **[roadmap](ROADMAP.md)** for what's coming, the [changelog](CHANGELOG.md) for what changed,
-> [progress.md](progress.md) for the detailed task list, and [docs/alpha-testing.md](docs/alpha-testing.md) for the
-> alpha test plan and known issues.
+> **Status: discontinued.** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
+> The final build is 0.3.0-alpha.12 (plus this notice). The [changelog](CHANGELOG.md) lists what is in it, and the
+> code stays here under the GPL for anyone who wants to fork it.
 
 ---
 

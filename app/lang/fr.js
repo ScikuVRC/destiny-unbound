@@ -238,6 +238,9 @@
       'On a phone held upright, the spin buttons and the result sit at the bottom of the screen, where your thumb reaches.':
         "Sur un téléphone tenu à la verticale, les boutons de lancer et le résultat sont en bas de l'écran, à portée du pouce.",
       'Ask before leaving a saga': 'Demander avant de quitter une saga',
+
+      'Discontinued: no further updates. Thank you for playing!':
+        "Abandonné : plus de mises à jour. Merci d'avoir joué !",
       'A small check when you go back to the main menu in the middle of a saga.':
         "Une petite question quand vous revenez au menu principal au milieu d'une saga.",
       'Your sagas': 'Vos sagas',

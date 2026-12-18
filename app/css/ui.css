@@ -1021,3 +1021,9 @@ body .saga-log li {
     flex-basis: 100%;
   }
 }
+
+/* the project is discontinued: a quiet line beside the version on the title screen */
+.tscr .foot .discont {
+  font-weight: 600;
+  color: #f0c27a;
+}

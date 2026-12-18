@@ -1,5 +1,7 @@
 # Tester invite texts
 
+> **Discontinued (2026-12-18).** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
+
 Copy and send these yourself. The full plan is in [alpha-testing.md](alpha-testing.md).
 
 ## Short invite (a DM or a post)

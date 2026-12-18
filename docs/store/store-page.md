@@ -1,5 +1,7 @@
 # Destiny Unbound: store page kit
 
+> **Discontinued (2026-12-18).** Destiny Unbound is discontinued and won't get further updates. The last build stays playable. Thank you to everyone who played and tested.
+
 Everything needed to fill in an itch.io or Steam page. Screenshots are in `screenshots/` (1920×1080 PNG) and a
 80-second trailer is `trailer.mp4` (on YouTube: https://youtu.be/TFmxhzBBCbo) (rebuild it with `node scripts/make-trailer.js` after new screenshots).
 

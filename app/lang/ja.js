@@ -236,6 +236,9 @@
       'On a phone held upright, the spin buttons and the result sit at the bottom of the screen, where your thumb reaches.':
         'スマホを縦に持ったとき、回すボタンと結果を親指の届く画面下に置きます。',
       'Ask before leaving a saga': 'サーガを離れる前に確認する',
+
+      'Discontinued: no further updates. Thank you for playing!':
+        '開発終了：今後のアップデートはありません。遊んでくれてありがとう！',
       'A small check when you go back to the main menu in the middle of a saga.':
         'サーガの途中でメインメニューに戻るとき、確認します。',
       'Your sagas': 'あなたのサーガ',
